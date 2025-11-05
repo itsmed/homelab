@@ -1,0 +1,19 @@
+[project]
+name = "homelab"
+version = "0.1.0"
+description = "Automation for my homelab"
+authors = [
+    {name = "Dejon Gill",email = "dejonjgill@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ansible (>=12.1.0,<13.0.0)"
+]
+
+[tool.poetry]
+package-mode = false
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
