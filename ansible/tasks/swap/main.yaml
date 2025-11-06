@@ -1,0 +1,9 @@
+---
+
+- name: Disable swap
+  ansbile.bulitin.replace:
+    path: /etc/fstab
+    regexp: '^([^#].*?\sswap\s+sw\s+.*)$' # Matches lines with 'swap sw' not already commented
+    replace: '# \1'
+    backup: yes # Creates a backup of the original fstab file
+  become: true
